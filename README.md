@@ -28,6 +28,9 @@
     - git branch -M main
     - git push -u origin main
 
+## Generate HTML Report
+    - npx playwright show-report
+
 ## Project Structure
     -pages/loginPage.js
     -tests/login-spec.js
